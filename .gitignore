@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+.env
+
+# Experiment outputs and large artifacts
+outputs/
+results/
+checkpoints/
+wandb/
+swanlog/
+my_cache/
+*.log
+*.jsonl
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
